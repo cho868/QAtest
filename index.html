@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BURST FIGHTERS - QA Test Fighting Game</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="wrapper">
+  <div id="game-container">
+    <canvas id="game" width="960" height="540"></canvas>
+    <div id="debug-panel" class="hidden">
+      <h3>DEBUG PANEL <span id="debug-frame"></span></h3>
+      <div class="debug-columns">
+        <div id="debug-p1" class="debug-fighter"></div>
+        <div id="debug-p2" class="debug-fighter"></div>
+      </div>
+      <div id="debug-toggles">
+        <b>キー操作:</b>
+        [0] パネル表示 /
+        [1] 判定表示 /
+        [2] スロー /
+        [3] ポーズ /
+        [4] コマ送り /
+        [5] HP全回復 /
+        [6] P1のHPを1に /
+        [7] P2のHPを1に /
+        [8] タイマー停止 /
+        [9] CPU無効化
+      </div>
+      <div id="debug-log-title"><b>EVENT LOG</b> (最新20件)</div>
+      <div id="debug-log"></div>
+    </div>
+  </div>
+  <div id="controls-help">
+    <div class="help-col">
+      <b>P1:</b> A/D 移動, W ジャンプ, S しゃがみ, F 弱攻撃, G 強攻撃, H 必殺技(飛び道具), 相手と反対方向でガード
+    </div>
+    <div class="help-col">
+      <b>P2:</b> ←/→ 移動, ↑ ジャンプ, ↓ しゃがみ, K 弱攻撃, L 強攻撃, ; 必殺技
+    </div>
+  </div>
+</div>
+<script src="js/constants.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/input.js"></script>
+<script src="js/fighter.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/debug.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

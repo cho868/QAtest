@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #10121a;
+  color: #e0e0e0;
+  font-family: "Segoe UI", "Hiragino Sans", "Meiryo", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+#wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#game-container {
+  position: relative;
+}
+
+canvas {
+  display: block;
+  background: #000;
+  border: 2px solid #3a3f55;
+  border-radius: 4px;
+  image-rendering: pixelated;
+}
+
+#controls-help {
+  display: flex;
+  gap: 24px;
+  font-size: 12px;
+  color: #9aa0b8;
+  max-width: 960px;
+}
+
+#debug-panel {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  margin-left: 10px;
+  width: 360px;
+  background: rgba(12, 14, 22, 0.95);
+  border: 1px solid #3a3f55;
+  border-radius: 4px;
+  padding: 10px;
+  font-family: "Consolas", "Menlo", monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+#debug-panel.hidden {
+  display: none;
+}
+
+#debug-panel h3 {
+  color: #6fe36f;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+#debug-frame {
+  color: #9aa0b8;
+  font-weight: normal;
+  float: right;
+}
+
+.debug-columns {
+  display: flex;
+  gap: 8px;
+}
+
+.debug-fighter {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 3px;
+  padding: 6px;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+#debug-toggles {
+  margin-top: 8px;
+  color: #c8b866;
+  font-size: 10px;
+}
+
+#debug-log-title {
+  margin-top: 8px;
+  color: #6fb8e3;
+}
+
+#debug-log {
+  height: 200px;
+  overflow-y: auto;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 3px;
+  padding: 4px 6px;
+  margin-top: 4px;
+  color: #b8c0d8;
+}
+
+#debug-log .log-hit { color: #ff9a6f; }
+#debug-log .log-ko { color: #ff5a5a; font-weight: bold; }
+#debug-log .log-round { color: #6fe36f; }
+#debug-log .log-system { color: #c8b866; }
